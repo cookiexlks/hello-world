@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CO₂ Emissions Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f1222;
+      --panel: #171a2e;
+      --accent: #6ee7b7;
+      --accent2: #60a5fa;
+      --text: #e5e7eb;
+      --muted: #9aa4b2;
+      --danger: #f87171;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 10% 10%, #11132a, var(--bg));
+      color: var(--text);
+    }
+    header {
+      padding: 24px 20px;
+      border-bottom: 1px solid #232642;
+      background: linear-gradient(180deg, #141736, #101327);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      letter-spacing: 0.4px;
+    }
+    header p { margin: 6px 0 0; color: var(--muted); }
+    main {
+      display: grid;
+      grid-template-columns: 1.1fr 1.6fr;
+      gap: 18px;
+      padding: 20px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid #242852;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.1rem;
+      border-bottom: 1px dashed #2a2d53;
+      padding-bottom: 8px;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    label { font-size: 0.9rem; color: var(--muted); display: block; margin-bottom: 6px; }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #2c315e;
+      background: #12142a;
+      color: var(--text);
+      outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent2); }
+    .actions {
